@@ -1,6 +1,6 @@
 ====================================================================
 VISITOR PHOTO SLIDESHOW - GIT COMMAND PROMPT HISTORY & LOG
-Repository: https://github.com/Rudra7461/Visitor-Photo-Slideshow-.git
+Repository: https://github.com/heer22patel/Visitor_Photo_Slideshow
 ====================================================================
 
 --- STEP 1: NAVIGATE TO PROJECT DIRECTORY ---
@@ -8,7 +8,7 @@ cd C:\xampp\htdocs\visitor_slideshow
 
 --- STEP 2: INITIALIZE GIT AND CONFIGURE REMOTE ---
 git init
-git remote set-url origin https://github.com/Rudra7461/Visitor-Photo-Slideshow-.git
+git remote set-url origin https://github.com/heer22patel/Visitor_Photo_Slideshow.git
 git branch -M main
 
 --- STEP 3: INCREMENTAL COMMITS (ASSIGNMENT REQUIREMENT) ---
